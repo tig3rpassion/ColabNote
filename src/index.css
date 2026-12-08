@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8f9fa;
+    color: #1f2328;
+  }
+
+  code,
+  pre,
+  kbd,
+  samp {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Rendered Markdown prose inside text cells */
+.colab-markdown {
+  color: #1f2328;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.colab-markdown h1 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: #111827;
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.colab-markdown h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  color: #111827;
+  margin-top: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.colab-markdown h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-top: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.colab-markdown p {
+  margin-bottom: 0.65rem;
+}
+
+.colab-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.colab-markdown ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.colab-markdown ol {
+  list-style-type: decimal;
+  padding-left: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.colab-markdown li {
+  margin-bottom: 0.25rem;
+}
+
+.colab-markdown code {
+  background-color: #f1f3f4;
+  color: #b45309;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.colab-markdown pre {
+  background-color: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  margin-bottom: 0.75rem;
+}
+
+.colab-markdown pre code {
+  background: transparent;
+  color: #1f2328;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.colab-markdown blockquote {
+  background-color: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 0.65rem 1rem;
+  color: #4b5563;
+  margin-bottom: 0.75rem;
+}
+
+.colab-markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.colab-markdown th,
+.colab-markdown td {
+  border: 1px solid #e5e7eb;
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+}
+
+.colab-markdown th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.colab-markdown a {
+  color: #c25900;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Pandas DataFrame HTML table styling (Colab-inspired clean tabular grid) */
+.colab-df-output {
+  overflow-x: auto;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: #1f2328;
+}
+
+.colab-df-output table.dataframe,
+.colab-df-output table {
+  border-collapse: collapse;
+  border: 1px solid #e2e5e9;
+  background-color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+.colab-df-output thead th {
+  background-color: #f4f5f7;
+  color: #374151;
+  font-weight: 600;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #e2e5e9;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.colab-df-output thead th:first-child,
+.colab-df-output tbody th {
+  text-align: left;
+  background-color: #f9fafb;
+  color: #4b5563;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #e2e5e9;
+  white-space: nowrap;
+}
+
+.colab-df-output tbody td {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #eceff2;
+  text-align: right;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.colab-df-output tbody tr:nth-child(even) td {
+  background-color: #fafbfc;
+}
+
+.colab-df-output tbody tr:hover td {
+  background-color: #fff8eb;
+}

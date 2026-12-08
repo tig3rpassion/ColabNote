@@ -1,0 +1,6 @@
+{
+  "name": "ColabNote",
+  "description": "로컬 브라우저에서 Python 노트북을 실행하고 표준 .ipynb로 저장해 Google Colab에서 재실행할 수 있도록 점검·전달하는 연구 노트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
