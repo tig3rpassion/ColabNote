@@ -19,6 +19,8 @@
 ![업로드 전 확인](docs/06_upload_checked.png)
 
 ## 실행
+
+온라인 데모: https://tig3rpassion.github.io/ColabNote/
 ```bash
 npm install --legacy-peer-deps
 npm run dev   # http://localhost:3000
